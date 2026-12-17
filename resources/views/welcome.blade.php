@@ -18,11 +18,10 @@
                 <a class="brand" href="{{ route('home') }}" aria-label="SYFA CAR RENTAL - Beranda">
                     <span class="brand-mark" aria-hidden="true">
                         <svg viewBox="0 0 32 32" fill="none">
-                            <path d="M5 19.5h22l-2.2-6.1a3 3 0 0 0-2.8-2H10a3 3 0 0 0-2.8 2L5 19.5Z" fill="currentColor" opacity=".18"/>
-                            <path d="M5 19.5h22l-2.2-6.1a3 3 0 0 0-2.8-2H10a3 3 0 0 0-2.8 2L5 19.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-                            <path d="M4.5 19.5v5h3m17 0h3v-5M8 24.5h16M8 19.5l1 2h14l1-2M10.5 15h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="9" cy="21.5" r="1" fill="currentColor"/>
-                            <circle cx="23" cy="21.5" r="1" fill="currentColor"/>
+                            <path d="M4.5 19h23l-2-5.7a3 3 0 0 0-2.8-2H9.8a3 3 0 0 0-2.8 2l-2.5 5.7Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            <path d="M4.5 19v4a2 2 0 0 0 2 2H9m14 0h2.5a2 2 0 0 0 2-2v-4M9 19l1 2h12l1-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="9" cy="22" r="1" fill="currentColor"/>
+                            <circle cx="23" cy="22" r="1" fill="currentColor"/>
                         </svg>
                     </span>
                     <span class="brand-copy">
@@ -89,22 +88,18 @@
 
                     <div class="hero-visual">
                         <div class="hero-image-frame">
-                            <div class="image-glow" aria-hidden="true"></div>
                             <img
                                 class="hero-car"
-                                src="{{ asset('images/syfa-rental-hero.png') }}"
+                                src="{{ asset('images/syfa-rental-hero-transparent.png') }}"
                                 alt="Mobil Mitsubishi Pajero Sport berwarna putih"
-                                width="738"
+                                width="655"
                                 height="414"
                                 fetchpriority="high"
                             >
                             <span class="image-label"><span></span> Bersiap untuk perjalanan</span>
                         </div>
-                        <span class="hero-orbit hero-orbit-one" aria-hidden="true"></span>
-                        <span class="hero-orbit hero-orbit-two" aria-hidden="true"></span>
                     </div>
                 </div>
-                <div class="hero-bottom-shape" aria-hidden="true"></div>
             </section>
 
             <section class="section fleet-section" id="mobil" aria-labelledby="fleet-title">

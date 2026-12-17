@@ -10,16 +10,16 @@
 
 :root {
     color-scheme: light;
-    --blue-950: #153b5c;
-    --blue-900: #1d527c;
-    --blue-800: #276b9f;
-    --blue-700: #347fb5;
-    --blue-600: #4a93c9;
-    --blue-100: #e6f3ff;
-    --blue-50: #f4faff;
-    --ink: #24425c;
-    --muted: #6f879c;
-    --line: #e3edf5;
+    --blue-950: #102f4b;
+    --blue-900: #19486d;
+    --blue-800: #205f8d;
+    --blue-700: #2878aa;
+    --blue-600: #3c8cba;
+    --blue-100: #dceaf5;
+    --blue-50: #f2f6f9;
+    --ink: #1f3a50;
+    --muted: #5f768a;
+    --line: #dce6ee;
     --white: #fff;
     --shadow: 0 22px 60px rgb(34 91 135 / 10%);
 }
@@ -64,6 +64,11 @@ a:focus-visible {
     margin-inline: auto;
 }
 
+.nav-container,
+.hero-layout {
+    width: min(1200px, calc(100% - 48px));
+}
+
 .skip-link {
     position: fixed;
     z-index: 20;
@@ -84,17 +89,17 @@ a:focus-visible {
     position: sticky;
     z-index: 10;
     top: 0;
-    border-bottom: 1px solid rgb(222 235 246 / 78%);
-    background: rgb(255 255 255 / 94%);
+    border-bottom: 1px solid rgb(220 230 238 / 90%);
+    background: rgb(255 255 255 / 96%);
     backdrop-filter: blur(14px);
 }
 
 .nav-container {
     display: flex;
-    min-height: 78px;
+    min-height: 80px;
     align-items: center;
     justify-content: space-between;
-    gap: 28px;
+    gap: 24px;
 }
 
 .brand {
@@ -107,18 +112,18 @@ a:focus-visible {
 
 .brand-mark {
     display: grid;
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
     place-items: center;
-    border: 1px solid #d5e9f9;
-    border-radius: 13px;
-    background: var(--blue-50);
-    color: var(--blue-700);
+    border: 1px solid #d4e2ed;
+    border-radius: 12px;
+    background: #f2f6f9;
+    color: var(--blue-800);
 }
 
 .brand-mark svg {
-    width: 31px;
-    height: 31px;
+    width: 32px;
+    height: 32px;
 }
 
 .brand-copy {
@@ -127,7 +132,7 @@ a:focus-visible {
 }
 
 .brand-name {
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 800;
     letter-spacing: .13em;
 }
@@ -144,28 +149,28 @@ a:focus-visible {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 34px;
+    gap: 28px;
     margin-left: auto;
 }
 
 .nav-link {
     position: relative;
-    padding-block: 27px;
-    color: #5b748a;
-    font-size: 14px;
-    font-weight: 600;
+    padding-block: 28px;
+    color: #476177;
+    font-size: 16px;
+    font-weight: 650;
     transition: color .2s ease;
 }
 
 .nav-link::after {
     position: absolute;
     right: 0;
-    bottom: 17px;
+    bottom: 18px;
     left: 0;
     height: 2px;
     transform: scaleX(0);
     border-radius: 2px;
-    background: var(--blue-600);
+    background: var(--blue-700);
     content: '';
     transition: transform .2s ease;
 }
@@ -201,16 +206,17 @@ a:focus-visible {
 }
 
 .button-login {
-    min-height: 42px;
-    padding-inline: 21px;
-    border-color: #d6e8f7;
+    min-height: 46px;
+    padding-inline: 23px;
+    border-color: #ccdae5;
     background: var(--white);
     color: var(--blue-800);
+    font-size: 15px;
 }
 
 .button-login:hover:not(.is-unavailable) {
-    border-color: #a9d2f2;
-    background: var(--blue-50);
+    border-color: #a9c5d9;
+    background: #f2f6f9;
 }
 
 .mobile-login,
@@ -254,20 +260,20 @@ a:focus-visible {
 .hero-section {
     position: relative;
     overflow: hidden;
-    padding: 76px 0 86px;
+    padding: 62px 0 70px;
     background:
-        radial-gradient(ellipse at 75% 30%, rgb(208 234 255 / 75%), transparent 42%),
-        linear-gradient(120deg, #f8fcff 0%, #edf7ff 55%, #f7fbff 100%);
+        radial-gradient(ellipse at 78% 34%, rgb(218 232 243 / 62%), transparent 42%),
+        linear-gradient(120deg, #f8fafc 0%, #edf3f7 56%, #f6f9fb 100%);
 }
 
 .hero-layout {
     position: relative;
     z-index: 1;
     display: grid;
-    min-height: 440px;
+    min-height: 420px;
     align-items: center;
-    grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
-    gap: 34px;
+    grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+    gap: 38px;
 }
 
 .hero-copy {
@@ -297,14 +303,14 @@ a:focus-visible {
     max-width: 550px;
     margin: 19px 0 18px;
     color: var(--blue-950);
-    font-size: clamp(38px, 4.7vw, 58px);
+    font-size: clamp(40px, 4.6vw, 60px);
     font-weight: 750;
     letter-spacing: -.045em;
     line-height: 1.13;
 }
 
 .hero-copy h1 span {
-    color: var(--blue-700);
+    color: var(--blue-800);
 }
 
 .hero-copy > p {
@@ -350,53 +356,38 @@ a:focus-visible {
 .hero-visual {
     position: relative;
     min-width: 0;
-    padding: 22px 0 22px 12px;
+    display: grid;
+    place-items: center;
 }
 
 .hero-image-frame {
     position: relative;
     z-index: 1;
     display: grid;
-    min-height: 320px;
-    overflow: hidden;
     align-items: center;
-    border: 1px solid rgb(255 255 255 / 85%);
-    border-radius: 26px;
-    background: linear-gradient(145deg, #fefefe, #e1f1ff);
-    box-shadow: 0 26px 65px rgb(50 105 151 / 15%);
+    width: 100%;
 }
 
 .hero-car {
     position: relative;
     z-index: 1;
     display: block;
-    width: 100%;
+    width: 112%;
     height: auto;
-    mix-blend-mode: multiply;
     object-fit: contain;
-}
-
-.image-glow {
-    position: absolute;
-    top: 12%;
-    right: 12%;
-    width: 47%;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: rgb(177 218 250 / 42%);
-    filter: blur(35px);
+    transform: translateX(-3%);
 }
 
 .image-label {
     position: absolute;
     z-index: 2;
-    right: 18px;
-    bottom: 17px;
+    right: 2px;
+    bottom: 10px;
     display: inline-flex;
     align-items: center;
     gap: 8px;
     padding: 9px 13px;
-    border: 1px solid rgb(218 233 246 / 88%);
+    border: 1px solid rgb(207 221 232 / 88%);
     border-radius: 30px;
     background: rgb(255 255 255 / 92%);
     color: var(--blue-900);
@@ -409,37 +400,7 @@ a:focus-visible {
     width: 7px;
     height: 7px;
     border-radius: 50%;
-    background: #6da9d6;
-}
-
-.hero-orbit {
-    position: absolute;
-    border: 1px solid rgb(93 157 207 / 20%);
-    border-radius: 50%;
-}
-
-.hero-orbit-one {
-    top: 0;
-    right: -40px;
-    width: 116px;
-    height: 116px;
-}
-
-.hero-orbit-two {
-    bottom: 0;
-    left: -28px;
-    width: 70px;
-    height: 70px;
-}
-
-.hero-bottom-shape {
-    position: absolute;
-    right: -8%;
-    bottom: -78px;
-    left: -8%;
-    height: 115px;
-    transform: rotate(-2.2deg);
-    background: var(--white);
+    background: var(--blue-600);
 }
 
 .section {
@@ -768,21 +729,22 @@ a:focus-visible {
 
 @media (max-width: 900px) {
     .main-nav {
-        gap: 21px;
+        gap: 17px;
     }
 
     .hero-layout {
-        min-height: 390px;
+        min-height: 380px;
         grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-        gap: 20px;
+        gap: 24px;
     }
 
     .hero-copy h1 {
-        font-size: clamp(36px, 5vw, 48px);
+        font-size: clamp(36px, 4.8vw, 50px);
     }
 
-    .hero-image-frame {
-        min-height: 270px;
+    .hero-car {
+        width: 108%;
+        transform: translateX(-2%);
     }
 
     .steps-grid,
@@ -804,6 +766,11 @@ a:focus-visible {
         width: min(100% - 36px, 540px);
     }
 
+    .nav-container,
+    .hero-layout {
+        width: min(100% - 36px, 540px);
+    }
+
     .nav-container {
         min-height: 68px;
         flex-wrap: wrap;
@@ -811,8 +778,8 @@ a:focus-visible {
     }
 
     .brand-mark {
-        width: 39px;
-        height: 39px;
+        width: 40px;
+        height: 40px;
     }
 
     .brand-name {
@@ -869,7 +836,7 @@ a:focus-visible {
 
     .nav-link {
         padding: 11px 4px;
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .nav-link::after {
@@ -889,7 +856,7 @@ a:focus-visible {
     }
 
     .hero-section {
-        padding: 51px 0 74px;
+        padding: 48px 0 66px;
     }
 
     .hero-layout {
@@ -929,33 +896,19 @@ a:focus-visible {
     }
 
     .hero-visual {
-        padding: 10px 0 15px;
+        padding: 0;
     }
 
-    .hero-image-frame {
-        min-height: 0;
-        border-radius: 19px;
+    .hero-car {
+        width: 100%;
+        transform: none;
     }
 
     .image-label {
-        right: 10px;
-        bottom: 10px;
+        right: 0;
+        bottom: 5px;
         padding: 7px 10px;
         font-size: 10px;
-    }
-
-    .hero-orbit-one {
-        top: -10px;
-        right: -20px;
-        width: 76px;
-        height: 76px;
-    }
-
-    .hero-orbit-two {
-        bottom: 0;
-        left: -20px;
-        width: 48px;
-        height: 48px;
     }
 
     .section {
