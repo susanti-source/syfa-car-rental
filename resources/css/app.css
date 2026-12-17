@@ -477,66 +477,34 @@ a:focus-visible {
     padding-top: 66px;
 }
 
-.fleet-empty {
+.fleet-grid {
     display: grid;
-    min-height: 318px;
-    justify-items: center;
-    align-content: center;
-    padding: 32px 20px;
-    border: 1px dashed #c9deef;
-    border-radius: 20px;
-    background: linear-gradient(145deg, #fbfdff, #f5faff);
-    text-align: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
 }
 
-.empty-illustration {
-    position: relative;
-    display: grid;
-    width: 142px;
-    height: 93px;
-    margin-bottom: 12px;
-    align-items: center;
-    justify-items: center;
+.fleet-card {
+    overflow: hidden;
+    padding: 8px;
+    border: 1px solid #e6f0f8;
+    border-radius: 16px;
+    background: var(--white);
+    box-shadow: 0 10px 28px rgb(42 97 139 / 8%);
+    transition: transform .2s ease, box-shadow .2s ease;
 }
 
-.empty-illustration svg {
-    position: relative;
-    z-index: 1;
-    width: 120px;
-    height: 76px;
+.fleet-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgb(42 97 139 / 13%);
 }
 
-.empty-sun {
-    position: absolute;
-    top: 4px;
-    right: 10px;
-    width: 22px;
-    height: 22px;
-    border-radius: 50%;
-    background: #d9edff;
-}
-
-.empty-road {
-    position: absolute;
-    right: 4px;
-    bottom: 1px;
-    left: 4px;
-    height: 1px;
-    background: #bfd9ef;
-}
-
-.fleet-empty h3 {
-    margin: 7px 0 4px;
-    color: var(--blue-900);
-    font-size: 19px;
-    font-weight: 700;
-}
-
-.fleet-empty p {
-    max-width: 430px;
-    margin: 0;
-    color: var(--muted);
-    font-size: 14px;
+.fleet-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
 }
 
 .steps-section {
@@ -1011,17 +979,14 @@ a:focus-visible {
         font-size: 14px;
     }
 
-    .fleet-empty {
-        min-height: 285px;
-        padding-inline: 17px;
+    .fleet-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
     }
 
-    .fleet-empty h3 {
-        font-size: 17px;
-    }
-
-    .fleet-empty p {
-        font-size: 13px;
+    .fleet-card {
+        padding: 6px;
+        border-radius: 14px;
     }
 
     .steps-grid,

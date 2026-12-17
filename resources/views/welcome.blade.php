@@ -115,20 +115,19 @@
                         <p>Temukan kendaraan yang sesuai dengan kebutuhan perjalanan Anda.</p>
                     </div>
 
-                    <div class="fleet-empty">
-                        <div class="empty-illustration" aria-hidden="true">
-                            <span class="empty-sun"></span>
-                            <svg viewBox="0 0 120 76" fill="none">
-                                <path d="M15 49.5h90l-8.6-22.1a8 8 0 0 0-7.5-5.2H36.1a8 8 0 0 0-7.5 5.2L20 42.8h-5v6.7Z" fill="#d9edff" stroke="#4389c4" stroke-width="2.5" stroke-linejoin="round"/>
-                                <path d="M28.5 34h17V24.5h-9.4a6 6 0 0 0-5.6 3.8L28.5 34Zm22 0h34.8l-3.7-9.5H50.5V34Z" fill="#f8fcff" stroke="#4389c4" stroke-width="2.5" stroke-linejoin="round"/>
-                                <path d="M20 43h8m64 0h8M31 49.5a7 7 0 1 0 14 0m28 0a7 7 0 1 0 14 0" stroke="#4389c4" stroke-width="2.5" stroke-linecap="round"/>
-                                <circle cx="38" cy="50" r="2" fill="#4389c4"/>
-                                <circle cx="80" cy="50" r="2" fill="#4389c4"/>
-                            </svg>
-                            <span class="empty-road"></span>
-                        </div>
-                        <h3>Daftar kendaraan sedang disiapkan</h3>
-                        <p>Informasi mobil akan ditampilkan di sini setelah data kendaraan tersedia.</p>
+                    <div class="fleet-grid">
+                        <figure class="fleet-card">
+                            <img src="{{ asset('images/cars/mobil-1.png') }}" alt="Foto mobil berwarna putih" loading="lazy" decoding="async">
+                        </figure>
+                        <figure class="fleet-card">
+                            <img src="{{ asset('images/cars/mobil-2.png') }}" alt="Foto mobil berwarna hitam" loading="lazy" decoding="async">
+                        </figure>
+                        <figure class="fleet-card">
+                            <img src="{{ asset('images/cars/mobil-3.png') }}" alt="Foto mobil berwarna kuning" loading="lazy" decoding="async">
+                        </figure>
+                        <figure class="fleet-card">
+                            <img src="{{ asset('images/cars/mobil-4.png') }}" alt="Foto mobil berwarna putih" loading="lazy" decoding="async">
+                        </figure>
                     </div>
                 </div>
             </section>
