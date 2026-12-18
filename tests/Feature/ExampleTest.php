@@ -27,17 +27,16 @@ class ExampleTest extends TestCase
             ->assertSee('Pilihan Mobil Kami')
             ->assertSee('Bagaimana Cara Menyewa Mobil?')
             ->assertSee('Mengapa Memilih Syfa Rental Mobil?')
-            ->assertSee('Daftar kendaraan sedang disiapkan')
-            ->assertSee('images/syfa-rental-hero.png');
+            ->assertSee('images/syfa-rental-hero-transparent.png');
     }
 
-    public function test_unavailable_login_booking_and_whatsapp_details_are_not_fabricated(): void
+    public function test_available_login_and_unavailable_booking_and_whatsapp_details_are_shown(): void
     {
         $response = $this->get('/');
 
         $response
             ->assertOk()
-            ->assertSee('Halaman login belum tersedia.')
+            ->assertSee('Login')
             ->assertSee('Pemesanan online belum tersedia.')
             ->assertSee('Nomor telepon dan WhatsApp resmi belum dicantumkan.');
     }
